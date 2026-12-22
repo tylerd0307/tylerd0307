@@ -22,7 +22,7 @@ An agricultural research company adopted the platform my team of 4 shipped, afte
 Over three onboarding redesigns, new players reaching a real duel went from 27% to 88%.
 
 **[Internship tracker](https://github.com/tylerd0307/internship-tracker)**  
-A live web app built around 3 friction points from interviews with 4 students.
+Interviews with 4 students showed they didn't need another place to store applications, they needed a reason to come back. So this live web app is built around a 10-day follow-up reminder.
 
 **[This portfolio](https://github.com/tylerd0307/tylerd0307.github.io)**  
 Python builds it from YAML files. Every deploy has to pass browser tests, a link check, and a Lighthouse audit first.
